@@ -44,6 +44,8 @@ class Packages(unittest.TestCase):
             ((128, 1), "26.4-snapshot-7"),
         ]:
             cases.append((build.PREVIEW, fmt, base))
+            cases.append((build.STABLE, fmt, base))
+        cases.append((build.STABLE, (129, 0), "26.4-snapshot-7"))
         for name, fmt, base in cases:
             with self.subTest(pack=name, format=fmt):
                 recipes = installed(self.files[f"Slabs2Blocks-{name}.zip"], fmt)
@@ -65,6 +67,22 @@ class Packages(unittest.TestCase):
         self.assertEqual(slabs["blue_wool_slab"], "blue_wool")
         self.assertEqual(slabs["blue_concrete_slab"], "blue_concrete")
         self.assertNotIn("petrified_oak_slab", slabs)
+
+    def test_stable_pack_supports_java_26_4(self):
+        payload = self.files["Slabs2Blocks-1.20.2-26.4.zip"]
+        with zipfile.ZipFile(io.BytesIO(payload)) as pack:
+            metadata = json.loads(pack.read("pack.mcmeta"))["pack"]
+        self.assertEqual(metadata["max_format"], [129, 0])
+        recipes = installed(payload, (129, 0))
+        self.assertEqual(len(recipes), 105)
+        for slab, block in {
+            "calcite_slab": "calcite",
+            "polished_calcite_slab": "polished_calcite",
+            "polished_calcite_brick_slab": "polished_calcite_bricks",
+            "packed_ice_brick_slab": "packed_ice_bricks",
+            "snow_brick_slab": "snow_bricks",
+        }.items():
+            self.assertEqual(recipes[slab]["result"], {"id": f"minecraft:{block}", "count": 1})
 
     def test_release_bundle(self):
         self.assertEqual(self.files, build.release_files())

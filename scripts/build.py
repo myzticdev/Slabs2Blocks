@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = "Slabs2Blocks-myzticdev-All-Versions.zip"
-STABLE = "1.20.2-26.3"
+STABLE = "1.20.2-26.4"
 PREVIEW = "26.4-snapshot-1-to-pre-1"
 LEGACY = [
     ("1.13-1.13.2", 4, "1.13"),
@@ -23,18 +23,20 @@ LEGACY = [
     ("1.20-1.20.1", 15, "1.20"),
 ]
 # Inclusive format bounds and the last group of vanilla slabs available.
+PREVIEW_OVERLAYS = [
+    ((125, 0), (125, 0), "26.4-snapshot-5"),
+    ((125, 1), (125, 1), "26.4-snapshot-6"),
+    ((126, 0), (128, 1), "26.4-snapshot-7"),
+]
 STABLE_OVERLAYS = [
     ((41, 0), (47, 2147483647), "1.20"),
     ((48, 0), (56, 2147483647), "1.21"),
     ((57, 0), (60, 2147483647), "1.21"),
     ((61, 0), (106, 2147483647), "1.21.4"),
     ((107, 1), (120, 2147483647), "26.2"),
-    ((121, 0), (121, 0), "26.3"),
-]
-PREVIEW_OVERLAYS = [
-    ((125, 0), (125, 0), "26.4-snapshot-5"),
-    ((125, 1), (125, 1), "26.4-snapshot-6"),
-    ((126, 0), (128, 1), "26.4-snapshot-7"),
+    ((121, 0), (124, 2147483647), "26.3"),
+    *PREVIEW_OVERLAYS,
+    ((129, 0), (129, 0), "26.4-snapshot-7"),
 ]
 
 
