@@ -21,8 +21,8 @@ The slabs must match exactly. Vertical pairs still work for vanilla recipes such
 
 | Minecraft Java | Install this ZIP |
 | --- | --- |
+| 1.20.2 – 26.4 (includes 1.21.11) | [Slabs2Blocks-1.20.2-26.4.zip](https://github.com/myzticdev/Slabs2Blocks/releases/latest/download/Slabs2Blocks-1.20.2-26.4.zip) |
 | 26.4 Snapshot 1 through Pre-Release 1 (preview) | [Slabs2Blocks-26.4-snapshot-1-to-pre-1.zip](https://github.com/myzticdev/Slabs2Blocks/releases/latest/download/Slabs2Blocks-26.4-snapshot-1-to-pre-1.zip) |
-| 1.20.2 – 26.3 (includes 1.21.11) | [Slabs2Blocks-1.20.2-26.3.zip](https://github.com/myzticdev/Slabs2Blocks/releases/latest/download/Slabs2Blocks-1.20.2-26.3.zip) |
 | 1.20 – 1.20.1 | [Slabs2Blocks-1.20-1.20.1.zip](https://github.com/myzticdev/Slabs2Blocks/releases/latest/download/Slabs2Blocks-1.20-1.20.1.zip) |
 | 1.19.4 | [Slabs2Blocks-1.19.4.zip](https://github.com/myzticdev/Slabs2Blocks/releases/latest/download/Slabs2Blocks-1.19.4.zip) |
 | 1.19 – 1.19.3 | [Slabs2Blocks-1.19-1.19.3.zip](https://github.com/myzticdev/Slabs2Blocks/releases/latest/download/Slabs2Blocks-1.19-1.19.3.zip) |

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0] - 2026-12-10
+
+- Added stable Minecraft Java 26.4 support in `Slabs2Blocks-1.20.2-26.4.zip` using datapack format 129.0.
+- Added packed ice brick, snow brick, calcite, polished calcite, and polished calcite brick slab conversions to the stable download for 26.4, bringing it to 105 recipes.
+- Verified all 105 conversions with powered crafters after reloading the pack on a vanilla Java 26.4 server.
+
 ## [1.0.1] - 2026-11-25
 
 - Added the stone brick recipe icon to the datapack and README.
