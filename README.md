@@ -8,6 +8,8 @@ A vanilla Minecraft Java datapack by [myzticdev](https://mc.myztic.dev/).
 
 **[Download Slabs2Blocks](https://github.com/myzticdev/Slabs2Blocks/releases/latest)**
 
+![Two stone brick slabs side by side in a crafting table with one stone bricks block in the output slot](docs/Slabs2Blocks-crafting-table.png)
+
 ## Install
 
 1. Download the ZIP for your Minecraft Java version from the table below.
